@@ -617,5 +617,6 @@ POSITIONAL_FIELD_ORDER = (
     "kv_cache_dtype_skip_layers",
     "mm_decode_slots",
     "enable_hicache_write_back_device_anchor_lookup",
+    "enable_hicache_exclusive_l3",
 )
 # fmt: on
